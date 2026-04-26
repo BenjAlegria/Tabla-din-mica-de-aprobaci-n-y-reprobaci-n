@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Registro de Estudiantes</title>
+    <meta name="description" content="Tabla dinámica de aprobación y reprobación">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="assets/css/style.css">
+  </head>
+  <body>
+
+    <h1>Registro de Estudiantes</h1>
+
+    <input id="nombre" type="text" placeholder="Nombre">
+    <input id="nota" type="number" placeholder="Nota" min="1" max="7" step="0.1">
+    <button id="agregar">Agregar</button>
+
+    <p id="mensaje"></p>
+
+    <table id="tabla" border="1">
+      <tr>
+        <th>Nombre</th>
+        <th>Nota</th>
+        <th>Estado</th>
+      </tr>
+    </table>
+
+    <script src="assets/js/script.js" defer></script>
+  </body>
+</html>

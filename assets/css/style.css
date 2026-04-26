@@ -1,0 +1,12 @@
+table {
+  margin: auto;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+}
+
+.mensaje.hidden {
+  display: none;
+}
